@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.34",
-  "releaseSeq": 1,
-  "publishedAt": "2026-12-24T20:00:53Z",
-  "expiresAt": "2027-02-22T20:00:53Z",
+  "version": "0.1.35",
+  "releaseSeq": 2,
+  "publishedAt": "2026-12-24T21:28:26Z",
+  "expiresAt": "2027-02-22T21:28:26Z",
   "critical": false,
-  "notes": "First build with updates inside Scribe. From now on, new versions arrive here: Help, Updates, Check now.",
-  "buildCommit": "3a6a929da89c",
+  "notes": "- New switch: Help, Updates, \"Install updates automatically\". Off until you turn it on. Scribe then installs a new version by itself when nobody has touched the PC for 10 minutes, and never while you dictate, are in a meeting or have unsaved typing.\n- Scribe comes back beside the clock after an update it installed by itself.",
+  "buildCommit": "49c5e0a0bd32",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate34_x64-setup.exe",
-      "sha256": "03cc4127ee14b8e5f8ba1f89ca58fdb657873edb1647dc91882a24370e55caa4",
-      "size": 7984803,
-      "fileName": "PAPORWERK-Scribe_candidate34_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate35_x64-setup.exe",
+      "sha256": "3d1cf21dd276fc91312c586d2fc76f85ee92b4656f0496170c6bcf23e1b1fcb8",
+      "size": 7989080,
+      "fileName": "PAPORWERK-Scribe_candidate35_x64-setup.exe"
     }
   }
 }
