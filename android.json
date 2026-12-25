@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "product": "scribe-android",
- "versionCode": 16,
- "versionName": "0.3.8",
- "notes": "First build with \"Check for updates\" in About.",
- "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build16.apk",
- "sha256": "2409d3b5e5d3b1f7e77c13d1448660c50054c24cd91bb4b304c0889bcd9ba702",
+ "versionCode": 17,
+ "versionName": "0.3.9",
+ "notes": "\"Try again\" looks for the newest file first, and a full phone is reported as full.",
+ "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build17.apk",
+ "sha256": "b995b81be2addb651d49051256a9b881e0e02c494eeaa34d19b1bd04d643aeae",
  "size": 11485560
 }

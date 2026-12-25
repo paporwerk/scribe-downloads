@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.35",
-  "releaseSeq": 2,
-  "publishedAt": "2026-12-24T21:28:26Z",
-  "expiresAt": "2027-02-22T21:28:26Z",
+  "version": "0.1.36",
+  "releaseSeq": 3,
+  "publishedAt": "2026-12-25T04:34:16Z",
+  "expiresAt": "2027-02-23T04:34:16Z",
   "critical": false,
-  "notes": "- New switch: Help, Updates, \"Install updates automatically\". Off until you turn it on. Scribe then installs a new version by itself when nobody has touched the PC for 10 minutes, and never while you dictate, are in a meeting or have unsaved typing.\n- Scribe comes back beside the clock after an update it installed by itself.",
-  "buildCommit": "49c5e0a0bd32",
+  "notes": "- Updates no longer close Scribe over unsaved work. \"Install and restart\" asks first when something is not saved.\n- Meeting summaries by a language model keep amounts, dates and other true points that were dropped before.\n- Recovering a meeting twice no longer saves it twice.\n- Industry packs leave the phrases of your own snippets alone.",
+  "buildCommit": "1bff640ea755",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate35_x64-setup.exe",
-      "sha256": "3d1cf21dd276fc91312c586d2fc76f85ee92b4656f0496170c6bcf23e1b1fcb8",
-      "size": 7989080,
-      "fileName": "PAPORWERK-Scribe_candidate35_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate36_x64-setup.exe",
+      "sha256": "521e70791875a890fe07b7fe6a028ea56a04d6ec168099cbd662d1406a07d59d",
+      "size": 7991574,
+      "fileName": "PAPORWERK-Scribe_candidate36_x64-setup.exe"
     }
   }
 }
