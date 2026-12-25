@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.36",
-  "releaseSeq": 3,
-  "publishedAt": "2026-12-25T04:34:16Z",
-  "expiresAt": "2027-02-23T04:34:16Z",
+  "version": "0.1.37",
+  "releaseSeq": 4,
+  "publishedAt": "2026-12-25T20:18:38Z",
+  "expiresAt": "2027-02-23T20:18:38Z",
   "critical": false,
-  "notes": "- Updates no longer close Scribe over unsaved work. \"Install and restart\" asks first when something is not saved.\n- Meeting summaries by a language model keep amounts, dates and other true points that were dropped before.\n- Recovering a meeting twice no longer saves it twice.\n- Industry packs leave the phrases of your own snippets alone.",
-  "buildCommit": "1bff640ea755",
+  "notes": "- Editing a long selection by voice no longer loses its end.\n- \"Don't pay him, no wait, pay him on Friday\" keeps what you said when Scribe cannot tell what you meant.\n- A dictation made while another is retried is always typed. \"Insert again\" on the bar types into your window.\n- A meeting time limit of 0 keeps meetings, and Scribe says when a limit will remove some.",
+  "buildCommit": "cbc4b80a5635",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate36_x64-setup.exe",
-      "sha256": "521e70791875a890fe07b7fe6a028ea56a04d6ec168099cbd662d1406a07d59d",
-      "size": 7991574,
-      "fileName": "PAPORWERK-Scribe_candidate36_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate37_x64-setup.exe",
+      "sha256": "7b323b95bf85bbe1a867b0ddfa9e1ebd525fb558e083c7eb9fb2cb0960e71062",
+      "size": 7994266,
+      "fileName": "PAPORWERK-Scribe_candidate37_x64-setup.exe"
     }
   }
 }

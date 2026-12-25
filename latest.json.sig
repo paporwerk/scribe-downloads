@@ -1,1 +1,1 @@
-scribe-update-sig v1 a71acd19 dPh8AQlCX4alOdydCTf3IsYWyGK8990L9JEiZkUVtw0hiKFpKam0hwqatwlaq4F2tQvSNLJi18ybZVkRUAQEBg==
+scribe-update-sig v1 a71acd19 LGlW0az4OQbUoY9wir+WtBcIKzOoS2HrAv1TCkoO1wkZHlIQXLUkKblrk+xblQL8tr156PKh9i262yVLebcYBA==
