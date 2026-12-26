@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.38",
-  "releaseSeq": 5,
-  "publishedAt": "2026-12-26T02:41:25Z",
-  "expiresAt": "2027-02-24T02:41:25Z",
+  "version": "0.1.39",
+  "releaseSeq": 6,
+  "publishedAt": "2026-12-26T04:18:01Z",
+  "expiresAt": "2027-02-24T04:18:01Z",
   "critical": false,
-  "notes": "- New: Intercom. Pick a contact, hold the button and talk. Works between computers in the same building. Up to 16 people at once, one talker at a time.\n- A green banner shows when an update is ready.\n- If Windows refuses the dictation shortcut, Scribe keeps trying and offers another key.",
-  "buildCommit": "6b7460f0efac",
+  "notes": "- The hold key should now also start the microphone while Scribe's own window is in front.\n- A check for updates that hits a hiccup tries again by itself, and says why if it still fails.",
+  "buildCommit": "f65d877f5cbe",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate38_x64-setup.exe",
-      "sha256": "c1a1dc674b88d20dc8f29e752543eae483417f48244a0437fed3902b876ead2c",
-      "size": 8222342,
-      "fileName": "PAPORWERK-Scribe_candidate38_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate39_x64-setup.exe",
+      "sha256": "3d86253b2f410f4eca3c68daa61f16c235707c3c658dd69a0ef9e14160c437a4",
+      "size": 8223209,
+      "fileName": "PAPORWERK-Scribe_candidate39_x64-setup.exe"
     }
   }
 }
