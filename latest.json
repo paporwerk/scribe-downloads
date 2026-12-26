@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.39",
-  "releaseSeq": 6,
-  "publishedAt": "2026-12-26T04:18:01Z",
-  "expiresAt": "2027-02-24T04:18:01Z",
+  "version": "0.1.40",
+  "releaseSeq": 7,
+  "publishedAt": "2026-12-26T07:05:42Z",
+  "expiresAt": "2027-02-24T07:05:42Z",
   "critical": false,
-  "notes": "- The hold key should now also start the microphone while Scribe's own window is in front.\n- A check for updates that hits a hiccup tries again by itself, and says why if it still fails.",
-  "buildCommit": "f65d877f5cbe",
+  "notes": "- An update download that breaks off now goes on where it stopped, and says why if it still fails.\n- Words that are not a language no longer end up as the dictation language.",
+  "buildCommit": "d5f9f0000481",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate39_x64-setup.exe",
-      "sha256": "3d86253b2f410f4eca3c68daa61f16c235707c3c658dd69a0ef9e14160c437a4",
-      "size": 8223209,
-      "fileName": "PAPORWERK-Scribe_candidate39_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate40_x64-setup.exe",
+      "sha256": "23dd4375391ed7a3fcefa276d79a0cee0386bb94310049401b0ab7d4679fdcfc",
+      "size": 8224552,
+      "fileName": "PAPORWERK-Scribe_candidate40_x64-setup.exe"
     }
   }
 }
