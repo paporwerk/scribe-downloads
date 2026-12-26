@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.40",
-  "releaseSeq": 7,
-  "publishedAt": "2026-12-26T07:05:42Z",
-  "expiresAt": "2027-02-24T07:05:42Z",
+  "version": "0.1.41",
+  "releaseSeq": 8,
+  "publishedAt": "2026-12-26T09:31:19Z",
+  "expiresAt": "2027-02-24T09:31:19Z",
   "critical": false,
-  "notes": "- An update download that breaks off now goes on where it stopped, and says why if it still fails.\n- Words that are not a language no longer end up as the dictation language.",
-  "buildCommit": "d5f9f0000481",
+  "notes": "- The menu above the microphone names the tile you point at, in green, and says what it does.\n- The big window opens at the top of the page.",
+  "buildCommit": "c718a6579264",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate40_x64-setup.exe",
-      "sha256": "23dd4375391ed7a3fcefa276d79a0cee0386bb94310049401b0ab7d4679fdcfc",
-      "size": 8224552,
-      "fileName": "PAPORWERK-Scribe_candidate40_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate41_x64-setup.exe",
+      "sha256": "1eb2df21dff9177a6413705f2310f835c347917de4297a8d6024ec55bf64d698",
+      "size": 8224802,
+      "fileName": "PAPORWERK-Scribe_candidate41_x64-setup.exe"
     }
   }
 }
