@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.37",
-  "releaseSeq": 4,
-  "publishedAt": "2026-12-25T20:18:38Z",
-  "expiresAt": "2027-02-23T20:18:38Z",
+  "version": "0.1.38",
+  "releaseSeq": 5,
+  "publishedAt": "2026-12-26T02:41:25Z",
+  "expiresAt": "2027-02-24T02:41:25Z",
   "critical": false,
-  "notes": "- Editing a long selection by voice no longer loses its end.\n- \"Don't pay him, no wait, pay him on Friday\" keeps what you said when Scribe cannot tell what you meant.\n- A dictation made while another is retried is always typed. \"Insert again\" on the bar types into your window.\n- A meeting time limit of 0 keeps meetings, and Scribe says when a limit will remove some.",
-  "buildCommit": "cbc4b80a5635",
+  "notes": "- New: Intercom. Pick a contact, hold the button and talk. Works between computers in the same building. Up to 16 people at once, one talker at a time.\n- A green banner shows when an update is ready.\n- If Windows refuses the dictation shortcut, Scribe keeps trying and offers another key.",
+  "buildCommit": "6b7460f0efac",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate37_x64-setup.exe",
-      "sha256": "7b323b95bf85bbe1a867b0ddfa9e1ebd525fb558e083c7eb9fb2cb0960e71062",
-      "size": 7994266,
-      "fileName": "PAPORWERK-Scribe_candidate37_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate38_x64-setup.exe",
+      "sha256": "c1a1dc674b88d20dc8f29e752543eae483417f48244a0437fed3902b876ead2c",
+      "size": 8222342,
+      "fileName": "PAPORWERK-Scribe_candidate38_x64-setup.exe"
     }
   }
 }

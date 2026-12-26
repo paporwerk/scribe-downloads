@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "product": "scribe-android",
- "versionCode": 18,
- "versionName": "0.3.10",
- "notes": "Voice notes warn before the two-minute limit and keep what you said. An interrupted dictation keeps its recovery copy. Folding the phone keeps a reply on the screen.",
- "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build18.apk",
- "sha256": "dce08fa95a99c25da87d4a18cdf26c3bd1004201b514b7b1576387d43642e7dc",
- "size": 11485564
+ "versionCode": 19,
+ "versionName": "0.3.11",
+ "notes": "A green banner now shows when an update is ready.",
+ "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build19.apk",
+ "sha256": "249e8ced9c643910dde9db22d24d2f97c48ab36c693c073457d3a7bf61b810d9",
+ "size": 11503028
 }
