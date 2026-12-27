@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.42",
-  "releaseSeq": 9,
-  "publishedAt": "2026-12-27T03:51:12Z",
-  "expiresAt": "2027-02-25T03:51:12Z",
+  "version": "0.1.43",
+  "releaseSeq": 10,
+  "publishedAt": "2026-12-27T05:02:26Z",
+  "expiresAt": "2027-02-25T05:02:26Z",
   "critical": false,
-  "notes": "- Intercom: Connect works on a computer that already made a code of its own.\n- Intercom: when nobody is found, Scribe says what to check.",
-  "buildCommit": "461f017fc9b8",
+  "notes": "- The microphone bar, its menu and its cards have a soft shadow with no box around it on a light desktop.",
+  "buildCommit": "2a49dc7d7d35",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate42_x64-setup.exe",
-      "sha256": "5e51cae28237804ef0806cf3837199ba043a725e57364e2f67989c3579b5e343",
-      "size": 8228924,
-      "fileName": "PAPORWERK-Scribe_candidate42_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate43_x64-setup.exe",
+      "sha256": "1d20958f322642081b2e268c2965aad372b763f9c5fac849e3e016975eec666f",
+      "size": 8228314,
+      "fileName": "PAPORWERK-Scribe_candidate43_x64-setup.exe"
     }
   }
 }
