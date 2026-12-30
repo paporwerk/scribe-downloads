@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "product": "scribe-android",
- "versionCode": 19,
- "versionName": "0.3.11",
- "notes": "A green banner now shows when an update is ready.",
- "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build19.apk",
- "sha256": "249e8ced9c643910dde9db22d24d2f97c48ab36c693c073457d3a7bf61b810d9",
- "size": 11503028
+ "versionCode": 20,
+ "versionName": "0.3.12",
+ "notes": "When you correct yourself while talking (\"two, sorry, three\"), Scribe keeps only what you meant. \"Tuesday, actually Wednesday\" and \"make that three\" work too.",
+ "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build20.apk",
+ "sha256": "813a4e2c3dd0b942fcf4054e7da0e5526736ac044158332c4b4ec7282622e4be",
+ "size": 11530256
 }
