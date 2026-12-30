@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.43",
-  "releaseSeq": 10,
-  "publishedAt": "2026-12-27T05:02:26Z",
-  "expiresAt": "2027-02-25T05:02:26Z",
+  "version": "0.1.44",
+  "releaseSeq": 11,
+  "publishedAt": "2026-12-30T03:33:25Z",
+  "expiresAt": "2027-02-28T03:33:25Z",
   "critical": false,
-  "notes": "- The microphone bar, its menu and its cards have a soft shadow with no box around it on a light desktop.",
-  "buildCommit": "2a49dc7d7d35",
+  "notes": "- Hold a side button on your mouse to dictate. Turn it on under General, Shortcuts. A quick click still goes Back or Forward.\n- Your numbers, next to History: words dictated, speaking speed and time saved. Counted on this PC only.\n- Right after dictating, say \"change Tuesday to Wednesday\" and Scribe corrects what it just typed.\n- When you correct yourself while talking (\"two, sorry, three\"), Scribe types only what you meant.",
+  "buildCommit": "6969ccd8d75f",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate43_x64-setup.exe",
-      "sha256": "1d20958f322642081b2e268c2965aad372b763f9c5fac849e3e016975eec666f",
-      "size": 8228314,
-      "fileName": "PAPORWERK-Scribe_candidate43_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate44_x64-setup.exe",
+      "sha256": "8225cd8dbea7262dc5539d893ef7d2a663b86902b8418a59fce12e0437b92b74",
+      "size": 8251991,
+      "fileName": "PAPORWERK-Scribe_candidate44_x64-setup.exe"
     }
   }
 }
