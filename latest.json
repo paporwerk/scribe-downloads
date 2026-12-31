@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.45",
-  "releaseSeq": 12,
-  "publishedAt": "2026-12-31T07:01:53Z",
-  "expiresAt": "2027-03-01T07:01:53Z",
+  "version": "0.1.46",
+  "releaseSeq": 13,
+  "publishedAt": "2026-12-31T18:01:51Z",
+  "expiresAt": "2027-03-01T18:01:51Z",
   "critical": false,
-  "notes": "- Only my voice: Scribe can leave a movie or other people talking in the background out of what it types. Set it up once under Settings, Speech, Only my voice (27 MB download, then read a short text out loud). It is off until you do.\n- A mouse button set up for dictating now counts, so \"Dictation is not ready\" no longer shows when it works.\n- Moving to a new PC: if a word in your word list is too long, Scribe now says which one.",
-  "buildCommit": "59cd815aaecf",
+  "notes": "- AI writer on this PC: meeting summaries, decisions, to-dos and answers about your notes, free and offline after one 2.9 GB download. Turn it on under Settings, Writing.\n- Notes grow while people talk, and words show up sooner during a meeting.\n- New meeting types: Class or talk, Brainstorm, Personal.\n- A second Parakeet speech model with 25 languages, as an optional download under Settings, Speech.\n- Medical mode, off until you turn it on: notes are encrypted and locked with a PIN, the cloud is off, and Scribe keeps a record of access. Keep the recovery code safe: without it and the PIN your notes cannot be opened.\n- Notes can move between phone and PC in a file locked with a password.",
+  "buildCommit": "617d7aa5b063",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate45_x64-setup.exe",
-      "sha256": "9e29f4f066dd34847f9eab28b0f26c204cfe7c21b7939d33cf1f78c0434b7123",
-      "size": 8297091,
-      "fileName": "PAPORWERK-Scribe_candidate45_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate46_x64-setup.exe",
+      "sha256": "69277dbf9979136c45ef3f6612dfaf8fc6f8cc1579665c578df07e5e19f3dbf6",
+      "size": 8451255,
+      "fileName": "PAPORWERK-Scribe_candidate46_x64-setup.exe"
     }
   }
 }

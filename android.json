@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "product": "scribe-android",
- "versionCode": 22,
- "versionName": "0.3.14",
- "notes": "- Only my voice: Scribe can leave other people talking around you out of what it types. Set it up once under Settings, Speech, Only my voice (27 MB download, then read a short text out loud). It is off until you do.",
- "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build22.apk",
- "sha256": "408852e573ad385080579a9ea39095a25041476b43d13acf947020e0af595c97",
- "size": 11807714
+ "versionCode": 23,
+ "versionName": "0.3.15",
+ "notes": "- Meetings are rebuilt: a better speech model, speakers you can name, and a summary with decisions and to-dos written on the phone. The speech model (416 MB), speaker labels (27 MB) and AI notes (2.84 GB) are separate downloads on the Meetings page.\n- Ask questions about one meeting or all your notes.\n- Notes can move between phone and PC in a file locked with a password.\n- Medical mode, off until you turn it on: notes are encrypted and locked with a PIN, the cloud is off, and Scribe keeps a record of access. Keep the recovery code safe: without it and the PIN your notes cannot be opened.",
+ "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build23.apk",
+ "sha256": "39063daffb512e2e0b453d556f902db1261d63339e54917e0a6af21d63092781",
+ "size": 23786096
 }
