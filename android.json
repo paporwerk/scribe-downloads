@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "product": "scribe-android",
- "versionCode": 21,
- "versionName": "0.3.13",
- "notes": "- Snippets: say a phrase you chose, Scribe types your saved text.\n- Fix that: right after dictating, say \"change Tuesday to Wednesday\" and Scribe corrects what it typed.\n- Ask Your Notes: ask a question, see the matching parts of your notes and meetings, word for word.\n- Audio Import: turn a recording (up to 3 hours) into a note.\n- Meeting Scribe is now in the bar's menu.\n- The green light under the chosen section no longer looks striped.",
- "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build21.apk",
- "sha256": "e3234e9661f7fff4eaf22e33efe672ad36dbb0109180ddb94edd7abbeaae38ad",
- "size": 11710643
+ "versionCode": 22,
+ "versionName": "0.3.14",
+ "notes": "- Only my voice: Scribe can leave other people talking around you out of what it types. Set it up once under Settings, Speech, Only my voice (27 MB download, then read a short text out loud). It is off until you do.",
+ "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build22.apk",
+ "sha256": "408852e573ad385080579a9ea39095a25041476b43d13acf947020e0af595c97",
+ "size": 11807714
 }

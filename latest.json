@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.44",
-  "releaseSeq": 11,
-  "publishedAt": "2026-12-30T03:33:25Z",
-  "expiresAt": "2027-02-28T03:33:25Z",
+  "version": "0.1.45",
+  "releaseSeq": 12,
+  "publishedAt": "2026-12-31T07:01:53Z",
+  "expiresAt": "2027-03-01T07:01:53Z",
   "critical": false,
-  "notes": "- Hold a side button on your mouse to dictate. Turn it on under General, Shortcuts. A quick click still goes Back or Forward.\n- Your numbers, next to History: words dictated, speaking speed and time saved. Counted on this PC only.\n- Right after dictating, say \"change Tuesday to Wednesday\" and Scribe corrects what it just typed.\n- When you correct yourself while talking (\"two, sorry, three\"), Scribe types only what you meant.",
-  "buildCommit": "6969ccd8d75f",
+  "notes": "- Only my voice: Scribe can leave a movie or other people talking in the background out of what it types. Set it up once under Settings, Speech, Only my voice (27 MB download, then read a short text out loud). It is off until you do.\n- A mouse button set up for dictating now counts, so \"Dictation is not ready\" no longer shows when it works.\n- Moving to a new PC: if a word in your word list is too long, Scribe now says which one.",
+  "buildCommit": "59cd815aaecf",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate44_x64-setup.exe",
-      "sha256": "8225cd8dbea7262dc5539d893ef7d2a663b86902b8418a59fce12e0437b92b74",
-      "size": 8251991,
-      "fileName": "PAPORWERK-Scribe_candidate44_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate45_x64-setup.exe",
+      "sha256": "9e29f4f066dd34847f9eab28b0f26c204cfe7c21b7939d33cf1f78c0434b7123",
+      "size": 8297091,
+      "fileName": "PAPORWERK-Scribe_candidate45_x64-setup.exe"
     }
   }
 }
