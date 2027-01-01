@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "product": "scribe-android",
- "versionCode": 23,
- "versionName": "0.3.15",
- "notes": "- Meetings are rebuilt: a better speech model, speakers you can name, and a summary with decisions and to-dos written on the phone. The speech model (416 MB), speaker labels (27 MB) and AI notes (2.84 GB) are separate downloads on the Meetings page.\n- Ask questions about one meeting or all your notes.\n- Notes can move between phone and PC in a file locked with a password.\n- Medical mode, off until you turn it on: notes are encrypted and locked with a PIN, the cloud is off, and Scribe keeps a record of access. Keep the recovery code safe: without it and the PIN your notes cannot be opened.",
- "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build23.apk",
- "sha256": "39063daffb512e2e0b453d556f902db1261d63339e54917e0a6af21d63092781",
- "size": 23786096
+ "versionCode": 24,
+ "versionName": "0.3.16",
+ "notes": "- Medical mode asks before it types into another app for the first time, from the bar and from the keyboard. Your yes counts until Scribe locks.\n- Medical mode: share and save with a password; the file opens in any web browser. Copied text leaves the clipboard after one minute.\n- Medical mode: can keep no history at all, and can lock when the screen turns off. The record of access now also shows opened lists and searches.\n- Fixed: in Medical mode, words still waiting on the bar could lose their recovery copy when Scribe locked.",
+ "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build24.apk",
+ "sha256": "ec79db3e4f7e95116b053c5df60af7a2c908a28115294fe078b6418e24970c1a",
+ "size": 23821501
 }

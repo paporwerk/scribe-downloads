@@ -2,19 +2,19 @@
   "schema": 1,
   "product": "scribe",
   "channel": "stable",
-  "version": "0.1.46",
-  "releaseSeq": 13,
-  "publishedAt": "2026-12-31T18:01:51Z",
-  "expiresAt": "2027-03-01T18:01:51Z",
+  "version": "0.1.47",
+  "releaseSeq": 14,
+  "publishedAt": "2027-01-01T09:29:24Z",
+  "expiresAt": "2027-03-02T09:29:24Z",
   "critical": false,
-  "notes": "- AI writer on this PC: meeting summaries, decisions, to-dos and answers about your notes, free and offline after one 2.9 GB download. Turn it on under Settings, Writing.\n- Notes grow while people talk, and words show up sooner during a meeting.\n- New meeting types: Class or talk, Brainstorm, Personal.\n- A second Parakeet speech model with 25 languages, as an optional download under Settings, Speech.\n- Medical mode, off until you turn it on: notes are encrypted and locked with a PIN, the cloud is off, and Scribe keeps a record of access. Keep the recovery code safe: without it and the PIN your notes cannot be opened.\n- Notes can move between phone and PC in a file locked with a password.",
-  "buildCommit": "617d7aa5b063",
+  "notes": "- Medical mode asks before it types into another program for the first time. Your yes counts until Scribe locks.\n- Medical mode: files can be saved with a password and then open in any web browser. Copied text leaves the clipboard after one minute and stays out of Windows' clipboard history.\n- Medical mode: locks when the PC goes to sleep, keeps Scribe out of screenshots and screen sharing, and can keep no history at all. The record of access now also shows opened lists and searches.\n- For everybody: the browser part inside Scribe no longer remembers what was typed into form fields.",
+  "buildCommit": "b256e1b12dd3",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate46_x64-setup.exe",
-      "sha256": "69277dbf9979136c45ef3f6612dfaf8fc6f8cc1579665c578df07e5e19f3dbf6",
-      "size": 8451255,
-      "fileName": "PAPORWERK-Scribe_candidate46_x64-setup.exe"
+      "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_candidate47_x64-setup.exe",
+      "sha256": "5c9e7910b725c084c587294186d05c9d947586912ccc3bf014724611f4cbfccb",
+      "size": 8462986,
+      "fileName": "PAPORWERK-Scribe_candidate47_x64-setup.exe"
     }
   }
 }
