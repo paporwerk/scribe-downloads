@@ -1,10 +1,10 @@
 {
  "schema": 1,
  "product": "scribe-android",
- "versionCode": 24,
- "versionName": "0.3.16",
- "notes": "- Medical mode asks before it types into another app for the first time, from the bar and from the keyboard. Your yes counts until Scribe locks.\n- Medical mode: share and save with a password; the file opens in any web browser. Copied text leaves the clipboard after one minute.\n- Medical mode: can keep no history at all, and can lock when the screen turns off. The record of access now also shows opened lists and searches.\n- Fixed: in Medical mode, words still waiting on the bar could lose their recovery copy when Scribe locked.",
- "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build24.apk",
- "sha256": "ec79db3e4f7e95116b053c5df60af7a2c908a28115294fe078b6418e24970c1a",
- "size": 23821501
+ "versionCode": 25,
+ "versionName": "0.3.17",
+ "notes": "- The Scribe bar can now stay out of the way. Settings, Bar: Always, On demand (hidden until you ask for it) or Adaptive (hides while the KYMCHEE keyboard is open).\n- Two new Quick Settings tiles: \"Scribe bar\" hides or shows the bar, \"Scribe dictate\" starts and finishes a dictation. Scribe's notification has the same buttons.\n- Hiding the bar never turns Scribe off.",
+ "url": "https://raw.githubusercontent.com/paporwerk/scribe-downloads/main/PAPORWERK-Scribe_android_build25.apk",
+ "sha256": "153d4200aaeb26a1c9fd970dbd39567da8d4989a7cdc0120e4c770edddec390f",
+ "size": 23823465
 }
